@@ -1,13 +1,13 @@
 {
     "schema": "1.0",
     "type": "whmcs-gateways",
-    "name": "HkbConnect",
+    "name": "hkbconnect",
     "license": "MIT",
     "category": "payments",
     "description": {
-        "name": "HkbConnect Gateway",
+        "name": "hkbconnect Gateway",
         "tagline": "UPI Payment Gateway to Collect Payments",
-        "long": "This Module will help you to collect payments via HkbConnect QR payment system.",
+        "long": "This Module will help you to collect payments via hkbconnect QR payment system.",
         "features": [
             "Instant Payment",
             "Realtime Response",
@@ -17,16 +17,16 @@
         ]
     },
     "support": {
-        "homepage": "https:\/\/hkbconnect.com\/", 
-        "learn_more": "https:\/\/hkbconnect.com\/", 
-        "email": "support@hkbconnect.com", 
-        "support_url": "https:\/\/hkbconnect.com\/contact",
-        "docs_url": "https:\/\/hkbconnect.com\/dashboard"
+        "homepage": "https:\/\/hbconnect.co.in\/", 
+        "learn_more": "https:\/\/hbconnect.co.in\/", 
+        "email": "support@hbconnect.co.in", 
+        "support_url": "https:\/\/hbconnect.co.in\/contact",
+        "docs_url": "https:\/\/hbconnect.co.in\/dashboard"
     },
     "authors": [
         {
             "name": "HkbConnect",
-            "homepage": "https:\/\/hkbconnect.com\/"
+            "homepage": "https:\/\/hbconnect.co.in\/"
         }
     ]
 }
